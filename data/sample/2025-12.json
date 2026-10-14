@@ -1,0 +1,1011 @@
+{
+ "linkedin": {
+  "posts": 6,
+  "reactions": 157,
+  "comments": 6,
+  "shares": 20,
+  "impressions": 5141,
+  "reach": 3138,
+  "engagements": 183,
+  "engagement_rate": 3.56,
+  "reactions_per_post": 26.2,
+  "impressions_per_post": 857,
+  "followers_gained": 33,
+  "followers_total": 2448,
+  "by_type": [
+   {
+    "type": "Team / people news",
+    "posts": 3,
+    "reactions": 97,
+    "impressions": 2663,
+    "engagements": 112,
+    "avg_reactions": 32.3,
+    "avg_impressions": 888,
+    "engagement_rate": 4.21
+   },
+   {
+    "type": "Culture / seasonal",
+    "posts": 3,
+    "reactions": 60,
+    "impressions": 2478,
+    "engagements": 71,
+    "avg_reactions": 20.0,
+    "avg_impressions": 826,
+    "engagement_rate": 2.87
+   }
+  ],
+  "top_posts": [
+   {
+    "date": "2025-12-07",
+    "summary": "A day in the life of our production team",
+    "reactions": 28,
+    "comments": 2,
+    "shares": 3,
+    "impressions": 742,
+    "reach": 431,
+    "type": "Team / people news",
+    "engagement_rate": 4.45,
+    "text": ""
+   },
+   {
+    "date": "2025-12-09",
+    "summary": "Season's greetings",
+    "reactions": 24,
+    "comments": 0,
+    "shares": 2,
+    "impressions": 764,
+    "reach": 479,
+    "type": "Culture / seasonal",
+    "engagement_rate": 3.4,
+    "text": ""
+   },
+   {
+    "date": "2025-12-10",
+    "summary": "Behind the scenes in our laboratory",
+    "reactions": 17,
+    "comments": 0,
+    "shares": 5,
+    "impressions": 840,
+    "reach": 514,
+    "type": "Culture / seasonal",
+    "engagement_rate": 2.62,
+    "text": ""
+   },
+   {
+    "date": "2025-12-14",
+    "summary": "Meet our new application scientist",
+    "reactions": 35,
+    "comments": 1,
+    "shares": 5,
+    "impressions": 950,
+    "reach": 579,
+    "type": "Team / people news",
+    "engagement_rate": 4.32,
+    "text": ""
+   },
+   {
+    "date": "2025-12-23",
+    "summary": "Our customer support team, behind the scenes",
+    "reactions": 34,
+    "comments": 2,
+    "shares": 2,
+    "impressions": 971,
+    "reach": 608,
+    "type": "Team / people news",
+    "engagement_rate": 3.91,
+    "text": ""
+   },
+   {
+    "date": "2025-12-26",
+    "summary": "Team day out",
+    "reactions": 19,
+    "comments": 1,
+    "shares": 3,
+    "impressions": 874,
+    "reach": 527,
+    "type": "Culture / seasonal",
+    "engagement_rate": 2.63,
+    "text": ""
+   }
+  ]
+ },
+ "website": {
+  "sessions": 3838,
+  "totalUsers": 3301,
+  "newUsers": 2226,
+  "engagedSessions": 1746,
+  "keyEvents": 4091,
+  "engagement_rate": 45.5,
+  "channels": [
+   {
+    "channel": "Direct",
+    "sessions": 2487,
+    "engagement_rate": 5.0,
+    "key_events": 2238,
+    "share": 64.8
+   },
+   {
+    "channel": "Organic Search",
+    "sessions": 904,
+    "engagement_rate": 84.0,
+    "key_events": 814,
+    "share": 23.6
+   },
+   {
+    "channel": "Referral",
+    "sessions": 151,
+    "engagement_rate": 72.0,
+    "key_events": 136,
+    "share": 3.9
+   },
+   {
+    "channel": "Email",
+    "sessions": 108,
+    "engagement_rate": 92.0,
+    "key_events": 97,
+    "share": 2.8
+   },
+   {
+    "channel": "Unassigned",
+    "sessions": 65,
+    "engagement_rate": 72.0,
+    "key_events": 58,
+    "share": 1.7
+   },
+   {
+    "channel": "Organic Social",
+    "sessions": 54,
+    "engagement_rate": 72.0,
+    "key_events": 49,
+    "share": 1.4
+   },
+   {
+    "channel": "Paid Search",
+    "sessions": 43,
+    "engagement_rate": 72.0,
+    "key_events": 39,
+    "share": 1.1
+   },
+   {
+    "channel": "AI assistants (by source)",
+    "sessions": 26,
+    "engagement_rate": 76.0,
+    "key_events": 31,
+    "share": 0.7
+   }
+  ],
+  "events": {
+   "page_view": 6800,
+   "form_submit": 664,
+   "form_start": 1081,
+   "file_download": 227,
+   "view_item": 1176,
+   "contact_page": 210
+  },
+  "total_views": 6800
+ },
+ "leadfeeder": {
+  "visits": 1077,
+  "companies": 333,
+  "companies_downloading": 93,
+  "companies_contact": 51,
+  "companies_form": 67,
+  "download_events": 147,
+  "distinct_files": 50,
+  "monthly": [
+   {
+    "month": "2025-12",
+    "visits": null,
+    "companies": 333
+   }
+  ],
+  "sections": [
+   {
+    "section": "home",
+    "companies": 193
+   },
+   {
+    "section": "product",
+    "companies": 175
+   },
+   {
+    "section": "t",
+    "companies": 111
+   },
+   {
+    "section": "resources",
+    "companies": 79
+   },
+   {
+    "section": "news",
+    "companies": 60
+   },
+   {
+    "section": "contact",
+    "companies": 48
+   }
+  ],
+  "top_product_pages": [
+   {
+    "page": "/product/c-reactive-protein-monoclonal-antibody-cr2201",
+    "companies": 66,
+    "title": "C-reactive protein monoclonal antibody CR2201"
+   },
+   {
+    "page": "/product/c-reactive-protein-native-antigen-ag2210",
+    "companies": 42,
+    "title": "C-reactive protein native antigen AG2210"
+   },
+   {
+    "page": "/product/nt-probnp-monoclonal-antibody-nb2015",
+    "companies": 30,
+    "title": "NT-proBNP monoclonal antibody NB2015"
+   },
+   {
+    "page": "/product/procalcitonin-monoclonal-antibody-pc2301",
+    "companies": 24,
+    "title": "Procalcitonin monoclonal antibody PC2301"
+   },
+   {
+    "page": "/product/nt-probnp-recombinant-antigen-ag2040",
+    "companies": 21,
+    "title": "NT-proBNP recombinant antigen AG2040"
+   },
+   {
+    "page": "/product/d-dimer-monoclonal-antibody-dd2401",
+    "companies": 17,
+    "title": "D-dimer monoclonal antibody DD2401"
+   },
+   {
+    "page": "/product/goat-anti-mouse-igg-secondary-antibody-sa1001",
+    "companies": 16,
+    "title": "Goat anti-mouse IgG secondary antibody SA1001"
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1021",
+    "companies": 15,
+    "title": "Cardiac troponin I monoclonal antibody CT1021"
+   },
+   {
+    "page": "/product/tsh-monoclonal-antibody-th2501",
+    "companies": 13,
+    "title": "TSH monoclonal antibody TH2501"
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1034",
+    "companies": 12,
+    "title": "Cardiac troponin I monoclonal antibody CT1034"
+   },
+   {
+    "page": "/product/blocking-reagent-for-immunoassays-br1010",
+    "companies": 12,
+    "title": "Blocking reagent for immunoassays BR1010"
+   },
+   {
+    "page": "/product/procalcitonin-recombinant-antigen-ag2330",
+    "companies": 10,
+    "title": "Procalcitonin recombinant antigen AG2330"
+   },
+   {
+    "page": "/product/neurofilament-light-monoclonal-antibody-nf3101",
+    "companies": 9,
+    "title": "Neurofilament light monoclonal antibody NF3101"
+   },
+   {
+    "page": "/product/recombinant-hbsag-antigen-ag3307",
+    "companies": 9,
+    "title": "Recombinant HBsAg antigen AG3307"
+   },
+   {
+    "page": "/product/d-dimer-antigen-ag2420",
+    "companies": 7,
+    "title": "D-dimer antigen AG2420"
+   },
+   {
+    "page": "/product/tsh-native-antigen-ag2510",
+    "companies": 7,
+    "title": "TSH native antigen AG2510"
+   },
+   {
+    "page": "/product/interleukin-6-monoclonal-antibody-il3401",
+    "companies": 7,
+    "title": "Interleukin-6 monoclonal antibody IL3401"
+   },
+   {
+    "page": "/product/influenza-a-nucleoprotein-monoclonal-antibody-fl3701",
+    "companies": 7,
+    "title": "Influenza A nucleoprotein monoclonal antibody FL3701"
+   },
+   {
+    "page": "/product/stabilised-human-serum-matrix-sm1020",
+    "companies": 7,
+    "title": "Stabilised human serum matrix SM1020"
+   },
+   {
+    "page": "/product/troponin-i-recombinant-antigen-ag1102",
+    "companies": 6,
+    "title": "Troponin I recombinant antigen AG1102"
+   },
+   {
+    "page": "/product/neurofilament-light-recombinant-antigen-ag3120",
+    "companies": 6,
+    "title": "Neurofilament light recombinant antigen AG3120"
+   },
+   {
+    "page": "/product/hiv-1-p24-monoclonal-antibody-hv3601",
+    "companies": 6,
+    "title": "HIV-1 p24 monoclonal antibody HV3601"
+   },
+   {
+    "page": "/product/hbsag-monoclonal-antibody-hb3310",
+    "companies": 5,
+    "title": "HBsAg monoclonal antibody HB3310"
+   },
+   {
+    "page": "/product/hcv-core-recombinant-antigen-ag3501",
+    "companies": 5,
+    "title": "HCV core recombinant antigen AG3501"
+   },
+   {
+    "page": "/product/troponin-i-native-antigen-ag1110",
+    "companies": 4,
+    "title": "Troponin I native antigen AG1110"
+   },
+   {
+    "page": "/product/hiv-1-gp41-recombinant-antigen-ag3620",
+    "companies": 4,
+    "title": "HIV-1 gp41 recombinant antigen AG3620"
+   },
+   {
+    "page": "/product/influenza-b-nucleoprotein-monoclonal-antibody-fl3720",
+    "companies": 4,
+    "title": "Influenza B nucleoprotein monoclonal antibody FL3720"
+   },
+   {
+    "page": "/product/gfap-monoclonal-antibody-gf3201",
+    "companies": 2,
+    "title": "GFAP monoclonal antibody GF3201"
+   },
+   {
+    "page": "/product/interleukin-6-recombinant-antigen-ag3410",
+    "companies": 2,
+    "title": "Interleukin-6 recombinant antigen AG3410"
+   },
+   {
+    "page": "/product/hcv-ns3-recombinant-antigen-ag3510",
+    "companies": 2,
+    "title": "HCV NS3 recombinant antigen AG3510"
+   }
+  ],
+  "top_category_pages": [
+   {
+    "page": "/category/monoclonal-antibodies",
+    "companies": 94
+   },
+   {
+    "page": "/category/recombinant-antigens",
+    "companies": 74
+   },
+   {
+    "page": "/category/native-antigens",
+    "companies": 41
+   },
+   {
+    "page": "/category/infectious-disease-markers",
+    "companies": 47
+   }
+  ],
+  "top_news_pages": [
+   {
+    "page": "/news/quality-certification-renewed",
+    "companies": 15,
+    "title": "Quality management certification renewed"
+   },
+   {
+    "page": "/news/new-recombinant-hbsag-antigen-ag3307",
+    "companies": 10,
+    "title": "New recombinant HBsAg antigen AG3307"
+   },
+   {
+    "page": "/news/new-application-laboratory-opens",
+    "companies": 6,
+    "title": "New application laboratory opens"
+   }
+  ],
+  "top_resource_pages": [],
+  "top_downloads": [
+   {
+    "file": "Product_catalogue_2025.pdf",
+    "companies": 31,
+    "downloads": 50
+   },
+   {
+    "file": "Application_note_CRP_assay_design.pdf",
+    "companies": 14,
+    "downloads": 23
+   },
+   {
+    "file": "Application_note_NT-proBNP_calibrators.pdf",
+    "companies": 8,
+    "downloads": 17
+   },
+   {
+    "file": "Antibody_pair_selection_guide.pdf",
+    "companies": 7,
+    "downloads": 14
+   },
+   {
+    "file": "Datasheet_AG3307_HBsAg.pdf",
+    "companies": 3,
+    "downloads": 6
+   }
+  ],
+  "downloads_by_area": [
+   {
+    "area": "CRP",
+    "companies": 21
+   },
+   {
+    "area": "NT-proBNP",
+    "companies": 11
+   },
+   {
+    "area": "cardiac troponin I",
+    "companies": 7
+   },
+   {
+    "area": "procalcitonin",
+    "companies": 6
+   },
+   {
+    "area": "D-dimer",
+    "companies": 5
+   },
+   {
+    "area": "TSH",
+    "companies": 4
+   },
+   {
+    "area": "neurofilament light",
+    "companies": 3
+   },
+   {
+    "area": "HBsAg",
+    "companies": 3
+   },
+   {
+    "area": "IL-6",
+    "companies": 2
+   },
+   {
+    "area": "HIV",
+    "companies": 2
+   },
+   {
+    "area": "influenza",
+    "companies": 2
+   },
+   {
+    "area": "GFAP",
+    "companies": 1
+   },
+   {
+    "area": "HCV",
+    "companies": 1
+   }
+  ]
+ },
+ "newsletter": {
+  "newsletters": 1,
+  "all_sends": {
+   "sends": 1,
+   "delivered": 2929,
+   "open": 45.9,
+   "click": 14.3
+  },
+  "initial_sends": {
+   "sends": 1,
+   "delivered": 2929,
+   "open": 45.9,
+   "click": 14.3
+  },
+  "resends": {
+   "sends": 0,
+   "delivered": 0,
+   "open": null,
+   "click": null
+  },
+  "sends": [
+   {
+    "date": "2025-12-09",
+    "subject": "Season's greetings and our holiday schedule",
+    "type": "Initial",
+    "delivered": 2929,
+    "open": 45.9,
+    "click": 14.3,
+    "batches": 1,
+    "follows": null
+   }
+  ]
+ },
+ "search": {
+  "source": "Google Search Console (domain property), synthetic",
+  "days_covered": 31,
+  "days_in_period": 31,
+  "partial": false,
+  "clicks": 1138,
+  "impressions": 104557,
+  "ctr": 1.09,
+  "position": 15.6,
+  "product_pages": {
+   "clicks": 426,
+   "impressions": 31571,
+   "ctr": 1.35,
+   "position": 22.2,
+   "pages_appearing": 118,
+   "pages_clicked": 49
+  },
+  "all_by_host": [
+   {
+    "host": "www.[domain]",
+    "clicks": 888,
+    "impressions": 81554,
+    "pages": 258
+   },
+   {
+    "host": "[domain]",
+    "clicks": 250,
+    "impressions": 23003,
+    "pages": 85
+   }
+  ],
+  "by_group": [
+   {
+    "group": "CRP",
+    "clicks": 103,
+    "impressions": 6173,
+    "ctr": 1.67,
+    "position": 17.8,
+    "pages": 2
+   },
+   {
+    "group": "NT-proBNP",
+    "clicks": 62,
+    "impressions": 4428,
+    "ctr": 1.4,
+    "position": 19.0,
+    "pages": 2
+   },
+   {
+    "group": "cardiac troponin I",
+    "clicks": 36,
+    "impressions": 3078,
+    "ctr": 1.17,
+    "position": 24.7,
+    "pages": 4
+   },
+   {
+    "group": "procalcitonin",
+    "clicks": 31,
+    "impressions": 2548,
+    "ctr": 1.22,
+    "position": 20.1,
+    "pages": 2
+   },
+   {
+    "group": "neurofilament light",
+    "clicks": 23,
+    "impressions": 1375,
+    "ctr": 1.67,
+    "position": 14.7,
+    "pages": 2
+   },
+   {
+    "group": "D-dimer",
+    "clicks": 22,
+    "impressions": 2096,
+    "ctr": 1.05,
+    "position": 26.5,
+    "pages": 2
+   },
+   {
+    "group": "influenza",
+    "clicks": 18,
+    "impressions": 1532,
+    "ctr": 1.17,
+    "position": 25.5,
+    "pages": 2
+   },
+   {
+    "group": "TSH",
+    "clicks": 17,
+    "impressions": 1756,
+    "ctr": 0.97,
+    "position": 26.6,
+    "pages": 2
+   },
+   {
+    "group": "HBsAg",
+    "clicks": 13,
+    "impressions": 1020,
+    "ctr": 1.27,
+    "position": 31.3,
+    "pages": 2
+   },
+   {
+    "group": "HIV",
+    "clicks": 12,
+    "impressions": 1095,
+    "ctr": 1.1,
+    "position": 28.1,
+    "pages": 2
+   },
+   {
+    "group": "IL-6",
+    "clicks": 9,
+    "impressions": 915,
+    "ctr": 0.98,
+    "position": 28.8,
+    "pages": 2
+   },
+   {
+    "group": "HCV",
+    "clicks": 8,
+    "impressions": 702,
+    "ctr": 1.14,
+    "position": 31.4,
+    "pages": 2
+   },
+   {
+    "group": "GFAP",
+    "clicks": 7,
+    "impressions": 498,
+    "ctr": 1.41,
+    "position": 22.7,
+    "pages": 1
+   }
+  ],
+  "top_product_pages": [
+   {
+    "page": "/product/c-reactive-protein-monoclonal-antibody-cr2201",
+    "title": "C-reactive protein monoclonal antibody CR2201",
+    "host": "www.[domain]",
+    "clicks": 66,
+    "impressions": 3928,
+    "position": 17.9
+   },
+   {
+    "page": "/product/c-reactive-protein-native-antigen-ag2210",
+    "title": "C-reactive protein native antigen AG2210",
+    "host": "www.[domain]",
+    "clicks": 37,
+    "impressions": 2245,
+    "position": 17.8
+   },
+   {
+    "page": "/product/nt-probnp-monoclonal-antibody-nb2015",
+    "title": "NT-proBNP monoclonal antibody NB2015",
+    "host": "www.[domain]",
+    "clicks": 34,
+    "impressions": 2415,
+    "position": 18.1
+   },
+   {
+    "page": "/product/nt-probnp-recombinant-antigen-ag2040",
+    "title": "NT-proBNP recombinant antigen AG2040",
+    "host": "www.[domain]",
+    "clicks": 25,
+    "impressions": 1811,
+    "position": 18.4
+   },
+   {
+    "page": "/product/procalcitonin-monoclonal-antibody-pc2301",
+    "title": "Procalcitonin monoclonal antibody PC2301",
+    "host": "www.[domain]",
+    "clicks": 21,
+    "impressions": 1737,
+    "position": 18.5
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1021",
+    "title": "Cardiac troponin I monoclonal antibody CT1021",
+    "host": "www.[domain]",
+    "clicks": 17,
+    "impressions": 1455,
+    "position": 25.6
+   },
+   {
+    "page": "/product/d-dimer-monoclonal-antibody-dd2401",
+    "title": "D-dimer monoclonal antibody DD2401",
+    "host": "www.[domain]",
+    "clicks": 16,
+    "impressions": 1524,
+    "position": 25.7
+   },
+   {
+    "page": "/product/neurofilament-light-monoclonal-antibody-nf3101",
+    "title": "Neurofilament light monoclonal antibody NF3101",
+    "host": "www.[domain]",
+    "clicks": 15,
+    "impressions": 875,
+    "position": 14.1
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1034",
+    "title": "Cardiac troponin I monoclonal antibody CT1034",
+    "host": "www.[domain]",
+    "clicks": 12,
+    "impressions": 1063,
+    "position": 23.0
+   },
+   {
+    "page": "/product/tsh-monoclonal-antibody-th2501",
+    "title": "TSH monoclonal antibody TH2501",
+    "host": "www.[domain]",
+    "clicks": 11,
+    "impressions": 1117,
+    "position": 26.9
+   },
+   {
+    "page": "/product/influenza-a-nucleoprotein-monoclonal-antibody-fl3701",
+    "title": "Influenza A nucleoprotein monoclonal antibody FL3701",
+    "host": "www.[domain]",
+    "clicks": 11,
+    "impressions": 975,
+    "position": 24.6
+   },
+   {
+    "page": "/product/procalcitonin-recombinant-antigen-ag2330",
+    "title": "Procalcitonin recombinant antigen AG2330",
+    "host": "www.[domain]",
+    "clicks": 10,
+    "impressions": 811,
+    "position": 21.7
+   },
+   {
+    "page": "/product/neurofilament-light-recombinant-antigen-ag3120",
+    "title": "Neurofilament light recombinant antigen AG3120",
+    "host": "www.[domain]",
+    "clicks": 9,
+    "impressions": 562,
+    "position": 13.8
+   },
+   {
+    "page": "/product/recombinant-hbsag-antigen-ag3307",
+    "title": "Recombinant HBsAg antigen AG3307",
+    "host": "www.[domain]",
+    "clicks": 9,
+    "impressions": 742,
+    "position": 33.4
+   },
+   {
+    "page": "/product/hiv-1-p24-monoclonal-antibody-hv3601",
+    "title": "HIV-1 p24 monoclonal antibody HV3601",
+    "host": "www.[domain]",
+    "clicks": 8,
+    "impressions": 697,
+    "position": 28.3
+   },
+   {
+    "page": "/product/troponin-i-recombinant-antigen-ag1102",
+    "title": "Troponin I recombinant antigen AG1102",
+    "host": "www.[domain]",
+    "clicks": 7,
+    "impressions": 588,
+    "position": 25.1
+   },
+   {
+    "page": "/product/interleukin-6-monoclonal-antibody-il3401",
+    "title": "Interleukin-6 monoclonal antibody IL3401",
+    "host": "www.[domain]",
+    "clicks": 7,
+    "impressions": 707,
+    "position": 28.5
+   },
+   {
+    "page": "/product/influenza-b-nucleoprotein-monoclonal-antibody-fl3720",
+    "title": "Influenza B nucleoprotein monoclonal antibody FL3720",
+    "host": "www.[domain]",
+    "clicks": 7,
+    "impressions": 627,
+    "position": 23.1
+   },
+   {
+    "page": "/product/d-dimer-antigen-ag2420",
+    "title": "D-dimer antigen AG2420",
+    "host": "www.[domain]",
+    "clicks": 6,
+    "impressions": 572,
+    "position": 24.3
+   },
+   {
+    "page": "/product/tsh-native-antigen-ag2510",
+    "title": "TSH native antigen AG2510",
+    "host": "www.[domain]",
+    "clicks": 6,
+    "impressions": 639,
+    "position": 27.2
+   },
+   {
+    "page": "/product/hcv-core-recombinant-antigen-ag3501",
+    "title": "HCV core recombinant antigen AG3501",
+    "host": "www.[domain]",
+    "clicks": 6,
+    "impressions": 511,
+    "position": 34.5
+   },
+   {
+    "page": "/product/hbsag-monoclonal-antibody-hb3310",
+    "title": "HBsAg monoclonal antibody HB3310",
+    "host": "www.[domain]",
+    "clicks": 5,
+    "impressions": 371,
+    "position": 32.1
+   },
+   {
+    "page": "/product/hiv-1-gp41-recombinant-antigen-ag3620",
+    "title": "HIV-1 gp41 recombinant antigen AG3620",
+    "host": "www.[domain]",
+    "clicks": 5,
+    "impressions": 448,
+    "position": 29.2
+   },
+   {
+    "page": "/product/troponin-i-native-antigen-ag1110",
+    "title": "Troponin I native antigen AG1110",
+    "host": "www.[domain]",
+    "clicks": 4,
+    "impressions": 336,
+    "position": 25.5
+   },
+   {
+    "page": "/product/gfap-monoclonal-antibody-gf3201",
+    "title": "GFAP monoclonal antibody GF3201",
+    "host": "www.[domain]",
+    "clicks": 4,
+    "impressions": 272,
+    "position": 21.9
+   }
+  ],
+  "brand": {
+   "clicks": 307,
+   "impressions": 2272,
+   "queries": 6,
+   "query_clicks": 364,
+   "top_queries": [
+    {
+     "query": "[brand]",
+     "clicks": 141,
+     "impressions": 1045
+    },
+    {
+     "query": "[brand] antibodies",
+     "clicks": 43,
+     "impressions": 318
+    },
+    {
+     "query": "[brand] antigens",
+     "clicks": 31,
+     "impressions": 227
+    },
+    {
+     "query": "[brand] catalogue",
+     "clicks": 25,
+     "impressions": 182
+    },
+    {
+     "query": "[brand] datasheet",
+     "clicks": 21,
+     "impressions": 159
+    },
+    {
+     "query": "[brand] shop",
+     "clicks": 18,
+     "impressions": 136
+    }
+   ],
+   "rule": "queries containing the brand name; rows with >=1 click or >=5 impressions",
+   "share_of_query_clicks": 84.3
+  }
+ },
+ "awareness": {
+  "ai_sessions": 26,
+  "ai_engaged_sessions": 20,
+  "ai_by_source": [
+   {
+    "source": "chatgpt.com",
+    "sessions": 14,
+    "engaged": 11
+   },
+   {
+    "source": "perplexity.ai",
+    "sessions": 5,
+    "engaged": 4
+   },
+   {
+    "source": "gemini.google.com",
+    "sessions": 3,
+    "engaged": 2
+   },
+   {
+    "source": "copilot.microsoft.com",
+    "sessions": 3,
+    "engaged": 2
+   },
+   {
+    "source": "claude.ai",
+    "sessions": 2,
+    "engaged": 1
+   }
+  ],
+  "ai_rule": "GA4 session source matching known AI assistants (chatgpt, perplexity, gemini, copilot, claude.ai, ...)",
+  "product_page_views": 1836,
+  "product_views_by_group": [
+   {
+    "group": "CRP",
+    "views": 480
+   },
+   {
+    "group": "NT-proBNP",
+    "views": 219
+   },
+   {
+    "group": "cardiac troponin I",
+    "views": 143
+   },
+   {
+    "group": "procalcitonin",
+    "views": 143
+   },
+   {
+    "group": "D-dimer",
+    "views": 105
+   },
+   {
+    "group": "TSH",
+    "views": 86
+   },
+   {
+    "group": "neurofilament light",
+    "views": 67
+   },
+   {
+    "group": "HBsAg",
+    "views": 57
+   },
+   {
+    "group": "HIV",
+    "views": 43
+   },
+   {
+    "group": "influenza",
+    "views": 43
+   },
+   {
+    "group": "IL-6",
+    "views": 38
+   },
+   {
+    "group": "HCV",
+    "views": 33
+   },
+   {
+    "group": "GFAP",
+    "views": 14
+   }
+  ]
+ },
+ "context": {
+  "notes": "",
+  "source": "synthetic"
+ },
+ "gaps": [
+  "About 2,000 Direct sessions at ~5%% engagement are suspected bot traffic; sessions are inflated, so Direct traffic is not used as a brand metric."
+ ],
+ "schema_version": 1,
+ "period": "2025-12",
+ "start": "2025-12-01",
+ "end": "2025-12-31",
+ "captured_at": "2025-12-31T23:59:00+00:00",
+ "synthetic": true
+}

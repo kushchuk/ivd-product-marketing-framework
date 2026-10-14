@@ -1,0 +1,7 @@
+# GA4 export: never commit a service-account key (it works like a password),
+# and never commit exported data.
+ga4-export/**/*.json
+ga4-export/**/*.xlsx
+ga4-export/**/*.csv
+__pycache__/
+*.pyc

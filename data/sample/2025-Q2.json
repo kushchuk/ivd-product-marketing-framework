@@ -1,0 +1,1190 @@
+{
+ "period": "2025-Q2",
+ "schema_version": 1,
+ "linkedin": {
+  "posts": 19,
+  "reactions": 401,
+  "comments": 7,
+  "shares": 55,
+  "impressions": 14851,
+  "reach": 9063,
+  "followers_gained": 156,
+  "engagements": 463,
+  "engagement_rate": 3.12,
+  "reactions_per_post": 21.1,
+  "impressions_per_post": 782,
+  "followers_total": 2150,
+  "by_type": [
+   {
+    "type": "Events / trade fairs",
+    "posts": 1,
+    "reactions": 16,
+    "impressions": 995,
+    "engagements": 18,
+    "avg_reactions": 16.0,
+    "avg_impressions": 995,
+    "engagement_rate": 1.81
+   },
+   {
+    "type": "Team / people news",
+    "posts": 9,
+    "reactions": 248,
+    "impressions": 7591,
+    "engagements": 279,
+    "avg_reactions": 27.6,
+    "avg_impressions": 843,
+    "engagement_rate": 3.68
+   },
+   {
+    "type": "Culture / seasonal",
+    "posts": 5,
+    "reactions": 91,
+    "impressions": 3591,
+    "engagements": 108,
+    "avg_reactions": 18.2,
+    "avg_impressions": 718,
+    "engagement_rate": 3.01
+   },
+   {
+    "type": "Product / science education",
+    "posts": 4,
+    "reactions": 46,
+    "impressions": 2674,
+    "engagements": 58,
+    "avg_reactions": 11.5,
+    "avg_impressions": 668,
+    "engagement_rate": 2.17
+   }
+  ],
+  "top_posts": [
+   {
+    "date": "2025-06-25",
+    "summary": "Meet our new application scientist",
+    "reactions": 33,
+    "comments": 0,
+    "shares": 5,
+    "impressions": 1068,
+    "reach": 626,
+    "type": "Team / people news",
+    "engagement_rate": 3.56,
+    "text": ""
+   },
+   {
+    "date": "2025-05-15",
+    "summary": "Our customer support team, behind the scenes",
+    "reactions": 27,
+    "comments": 0,
+    "shares": 4,
+    "impressions": 1066,
+    "reach": 655,
+    "type": "Team / people news",
+    "engagement_rate": 2.91,
+    "text": ""
+   },
+   {
+    "date": "2025-05-25",
+    "summary": "Meet us at the European lab medicine congress",
+    "reactions": 16,
+    "comments": 0,
+    "shares": 2,
+    "impressions": 995,
+    "reach": 591,
+    "type": "Events / trade fairs",
+    "engagement_rate": 1.81,
+    "text": "Visit our booth at the European lab medicine congress."
+   },
+   {
+    "date": "2025-06-22",
+    "summary": "Welcoming two new team members in R&D",
+    "reactions": 40,
+    "comments": 0,
+    "shares": 4,
+    "impressions": 990,
+    "reach": 585,
+    "type": "Team / people news",
+    "engagement_rate": 4.44,
+    "text": ""
+   },
+   {
+    "date": "2025-04-02",
+    "summary": "A day in the life of our production team",
+    "reactions": 33,
+    "comments": 0,
+    "shares": 4,
+    "impressions": 894,
+    "reach": 565,
+    "type": "Team / people news",
+    "engagement_rate": 4.14,
+    "text": ""
+   },
+   {
+    "date": "2025-06-26",
+    "summary": "Summer greetings from the team",
+    "reactions": 24,
+    "comments": 2,
+    "shares": 2,
+    "impressions": 857,
+    "reach": 512,
+    "type": "Culture / seasonal",
+    "engagement_rate": 3.27,
+    "text": ""
+   },
+   {
+    "date": "2025-06-10",
+    "summary": "Neurofilament light: what assay developers ask us most",
+    "reactions": 14,
+    "comments": 0,
+    "shares": 5,
+    "impressions": 850,
+    "reach": 519,
+    "type": "Product / science education",
+    "engagement_rate": 2.24,
+    "text": "NfL is moving from research into clinical assays. Our application team answers the five most common questions."
+   },
+   {
+    "date": "2025-05-16",
+    "summary": "Behind the scenes in our laboratory",
+    "reactions": 16,
+    "comments": 0,
+    "shares": 3,
+    "impressions": 818,
+    "reach": 521,
+    "type": "Culture / seasonal",
+    "engagement_rate": 2.32,
+    "text": ""
+   },
+   {
+    "date": "2025-04-04",
+    "summary": "Meet our new application scientist",
+    "reactions": 22,
+    "comments": 1,
+    "shares": 1,
+    "impressions": 748,
+    "reach": 437,
+    "type": "Team / people news",
+    "engagement_rate": 3.21,
+    "text": ""
+   },
+   {
+    "date": "2025-04-02",
+    "summary": "Team day out",
+    "reactions": 19,
+    "comments": 1,
+    "shares": 4,
+    "impressions": 747,
+    "reach": 471,
+    "type": "Culture / seasonal",
+    "engagement_rate": 3.21,
+    "text": ""
+   },
+   {
+    "date": "2025-04-16",
+    "summary": "Welcoming two new team members in R&D",
+    "reactions": 30,
+    "comments": 0,
+    "shares": 3,
+    "impressions": 740,
+    "reach": 448,
+    "type": "Team / people news",
+    "engagement_rate": 4.46,
+    "text": ""
+   },
+   {
+    "date": "2025-06-18",
+    "summary": "Our customer support team, behind the scenes",
+    "reactions": 20,
+    "comments": 0,
+    "shares": 4,
+    "impressions": 738,
+    "reach": 443,
+    "type": "Team / people news",
+    "engagement_rate": 3.25,
+    "text": ""
+   },
+   {
+    "date": "2025-06-03",
+    "summary": "A day in the life of our production team",
+    "reactions": 22,
+    "comments": 0,
+    "shares": 2,
+    "impressions": 674,
+    "reach": 418,
+    "type": "Team / people news",
+    "engagement_rate": 3.56,
+    "text": ""
+   },
+   {
+    "date": "2025-06-05",
+    "summary": "Our customer support team, behind the scenes",
+    "reactions": 21,
+    "comments": 1,
+    "shares": 2,
+    "impressions": 673,
+    "reach": 403,
+    "type": "Team / people news",
+    "engagement_rate": 3.57,
+    "text": ""
+   },
+   {
+    "date": "2025-04-12",
+    "summary": "Assay development tip of the month",
+    "reactions": 11,
+    "comments": 1,
+    "shares": 3,
+    "impressions": 621,
+    "reach": 383,
+    "type": "Product / science education",
+    "engagement_rate": 2.42,
+    "text": "Practical tips on blocking and matrix effects in immunoassays."
+   },
+   {
+    "date": "2025-04-13",
+    "summary": "Behind the scenes in our laboratory",
+    "reactions": 14,
+    "comments": 1,
+    "shares": 3,
+    "impressions": 613,
+    "reach": 381,
+    "type": "Culture / seasonal",
+    "engagement_rate": 2.94,
+    "text": ""
+   },
+   {
+    "date": "2025-05-17",
+    "summary": "Choosing antibody pairs for high-sensitivity CRP assays",
+    "reactions": 9,
+    "comments": 0,
+    "shares": 1,
+    "impressions": 611,
+    "reach": 378,
+    "type": "Product / science education",
+    "engagement_rate": 1.64,
+    "text": "C-reactive protein (CRP) assay design: how epitope choice affects sensitivity. Featuring CR2201 and AG2210."
+   },
+   {
+    "date": "2025-04-16",
+    "summary": "Assay development tip of the month",
+    "reactions": 12,
+    "comments": 0,
+    "shares": 2,
+    "impressions": 592,
+    "reach": 373,
+    "type": "Product / science education",
+    "engagement_rate": 2.36,
+    "text": "Practical tips on blocking and matrix effects in immunoassays."
+   },
+   {
+    "date": "2025-05-14",
+    "summary": "Team day out",
+    "reactions": 18,
+    "comments": 0,
+    "shares": 1,
+    "impressions": 556,
+    "reach": 354,
+    "type": "Culture / seasonal",
+    "engagement_rate": 3.42,
+    "text": ""
+   }
+  ]
+ },
+ "website": {
+  "sessions": 7558,
+  "totalUsers": 6500,
+  "newUsers": 4384,
+  "engagedSessions": 6198,
+  "keyEvents": 15476,
+  "total_views": 18496,
+  "engagement_rate": 82.0,
+  "events": {
+   "page_view": 18496,
+   "view_item": 4496,
+   "form_start": 4001,
+   "form_submit": 2489,
+   "contact_page": 845,
+   "file_download": 838
+  },
+  "channels": [
+   {
+    "channel": "Organic Search",
+    "sessions": 3421,
+    "share": 45.3,
+    "engagement_rate": 84.0,
+    "key_events": 3078
+   },
+   {
+    "channel": "Direct",
+    "sessions": 2525,
+    "share": 33.4,
+    "engagement_rate": 79.0,
+    "key_events": 2272
+   },
+   {
+    "channel": "Referral",
+    "sessions": 570,
+    "share": 7.5,
+    "engagement_rate": 72.0,
+    "key_events": 513
+   },
+   {
+    "channel": "Email",
+    "sessions": 407,
+    "share": 5.4,
+    "engagement_rate": 92.0,
+    "key_events": 366
+   },
+   {
+    "channel": "Unassigned",
+    "sessions": 244,
+    "share": 3.2,
+    "engagement_rate": 72.0,
+    "key_events": 220
+   },
+   {
+    "channel": "Organic Social",
+    "sessions": 203,
+    "share": 2.7,
+    "engagement_rate": 72.0,
+    "key_events": 183
+   },
+   {
+    "channel": "Paid Search",
+    "sessions": 162,
+    "share": 2.1,
+    "engagement_rate": 72.0,
+    "key_events": 146
+   },
+   {
+    "channel": "AI assistants (by source)",
+    "sessions": 26,
+    "share": 0.3,
+    "engagement_rate": 76.0,
+    "key_events": 31
+   }
+  ],
+  "daily": []
+ },
+ "leadfeeder": {
+  "source": "synthetic re-pull over the whole quarter (distinct counts are never summed)",
+  "visits": 4771,
+  "download_events": 600,
+  "companies": 878,
+  "companies_downloading": 235,
+  "companies_contact": 140,
+  "companies_form": 171,
+  "companies_sum_if_double_counted": 1366,
+  "companies_downloading_sum_if_double_counted": 366,
+  "monthly": [
+   {
+    "month": "2025-04",
+    "companies": 442
+   },
+   {
+    "month": "2025-05",
+    "companies": 478
+   },
+   {
+    "month": "2025-06",
+    "companies": 446
+   }
+  ],
+  "sections": [
+   {
+    "section": "home",
+    "companies": 509
+   },
+   {
+    "section": "product",
+    "companies": 458
+   },
+   {
+    "section": "t",
+    "companies": 293
+   },
+   {
+    "section": "resources",
+    "companies": 213
+   },
+   {
+    "section": "news",
+    "companies": 166
+   },
+   {
+    "section": "contact",
+    "companies": 122
+   }
+  ],
+  "top_product_pages": [
+   {
+    "page": "/product/c-reactive-protein-monoclonal-antibody-cr2201",
+    "title": "C-reactive protein monoclonal antibody CR2201",
+    "companies": 174
+   },
+   {
+    "page": "/product/c-reactive-protein-native-antigen-ag2210",
+    "title": "C-reactive protein native antigen AG2210",
+    "companies": 106
+   },
+   {
+    "page": "/product/nt-probnp-monoclonal-antibody-nb2015",
+    "title": "NT-proBNP monoclonal antibody NB2015",
+    "companies": 72
+   },
+   {
+    "page": "/product/nt-probnp-recombinant-antigen-ag2040",
+    "title": "NT-proBNP recombinant antigen AG2040",
+    "companies": 56
+   },
+   {
+    "page": "/product/procalcitonin-monoclonal-antibody-pc2301",
+    "title": "Procalcitonin monoclonal antibody PC2301",
+    "companies": 54
+   },
+   {
+    "page": "/product/d-dimer-monoclonal-antibody-dd2401",
+    "title": "D-dimer monoclonal antibody DD2401",
+    "companies": 49
+   },
+   {
+    "page": "/product/goat-anti-mouse-igg-secondary-antibody-sa1001",
+    "title": "Goat anti-mouse IgG secondary antibody SA1001",
+    "companies": 43
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1021",
+    "title": "Cardiac troponin I monoclonal antibody CT1021",
+    "companies": 42
+   },
+   {
+    "page": "/product/tsh-monoclonal-antibody-th2501",
+    "title": "TSH monoclonal antibody TH2501",
+    "companies": 35
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1034",
+    "title": "Cardiac troponin I monoclonal antibody CT1034",
+    "companies": 31
+   },
+   {
+    "page": "/product/blocking-reagent-for-immunoassays-br1010",
+    "title": "Blocking reagent for immunoassays BR1010",
+    "companies": 28
+   },
+   {
+    "page": "/product/procalcitonin-recombinant-antigen-ag2330",
+    "title": "Procalcitonin recombinant antigen AG2330",
+    "companies": 26
+   },
+   {
+    "page": "/product/neurofilament-light-monoclonal-antibody-nf3101",
+    "title": "Neurofilament light monoclonal antibody NF3101",
+    "companies": 25
+   },
+   {
+    "page": "/product/tsh-native-antigen-ag2510",
+    "title": "TSH native antigen AG2510",
+    "companies": 20
+   },
+   {
+    "page": "/product/stabilised-human-serum-matrix-sm1020",
+    "title": "Stabilised human serum matrix SM1020",
+    "companies": 20
+   },
+   {
+    "page": "/product/d-dimer-antigen-ag2420",
+    "title": "D-dimer antigen AG2420",
+    "companies": 20
+   },
+   {
+    "page": "/product/troponin-i-recombinant-antigen-ag1102",
+    "title": "Troponin I recombinant antigen AG1102",
+    "companies": 18
+   },
+   {
+    "page": "/product/interleukin-6-monoclonal-antibody-il3401",
+    "title": "Interleukin-6 monoclonal antibody IL3401",
+    "companies": 17
+   },
+   {
+    "page": "/product/hcv-core-recombinant-antigen-ag3501",
+    "title": "HCV core recombinant antigen AG3501",
+    "companies": 15
+   },
+   {
+    "page": "/product/hiv-1-p24-monoclonal-antibody-hv3601",
+    "title": "HIV-1 p24 monoclonal antibody HV3601",
+    "companies": 15
+   },
+   {
+    "page": "/product/neurofilament-light-recombinant-antigen-ag3120",
+    "title": "Neurofilament light recombinant antigen AG3120",
+    "companies": 14
+   },
+   {
+    "page": "/product/troponin-i-native-antigen-ag1110",
+    "title": "Troponin I native antigen AG1110",
+    "companies": 10
+   },
+   {
+    "page": "/product/hiv-1-gp41-recombinant-antigen-ag3620",
+    "title": "HIV-1 gp41 recombinant antigen AG3620",
+    "companies": 9
+   },
+   {
+    "page": "/product/influenza-a-nucleoprotein-monoclonal-antibody-fl3701",
+    "title": "Influenza A nucleoprotein monoclonal antibody FL3701",
+    "companies": 9
+   },
+   {
+    "page": "/product/hcv-ns3-recombinant-antigen-ag3510",
+    "title": "HCV NS3 recombinant antigen AG3510",
+    "companies": 7
+   },
+   {
+    "page": "/product/interleukin-6-recombinant-antigen-ag3410",
+    "title": "Interleukin-6 recombinant antigen AG3410",
+    "companies": 6
+   },
+   {
+    "page": "/product/gfap-monoclonal-antibody-gf3201",
+    "title": "GFAP monoclonal antibody GF3201",
+    "companies": 5
+   },
+   {
+    "page": "/product/influenza-b-nucleoprotein-monoclonal-antibody-fl3720",
+    "title": "Influenza B nucleoprotein monoclonal antibody FL3720",
+    "companies": 5
+   }
+  ],
+  "top_category_pages": [
+   {
+    "page": "/category/monoclonal-antibodies",
+    "companies": 267
+   },
+   {
+    "page": "/category/recombinant-antigens",
+    "companies": 196
+   },
+   {
+    "page": "/category/infectious-disease-markers",
+    "companies": 125
+   },
+   {
+    "page": "/category/native-antigens",
+    "companies": 108
+   }
+  ],
+  "top_news_pages": [
+   {
+    "page": "/news/new-application-laboratory-opens",
+    "title": "New application laboratory opens",
+    "companies": 74
+   }
+  ],
+  "top_downloads": [
+   {
+    "file": "Product_catalogue_2025.pdf",
+    "downloads": 235,
+    "companies": 73
+   },
+   {
+    "file": "Application_note_CRP_assay_design.pdf",
+    "downloads": 101,
+    "companies": 32
+   },
+   {
+    "file": "Application_note_NT-proBNP_calibrators.pdf",
+    "downloads": 67,
+    "companies": 21
+   },
+   {
+    "file": "Antibody_pair_selection_guide.pdf",
+    "downloads": 51,
+    "companies": 18
+   }
+  ],
+  "downloads_by_area": [
+   {
+    "area": "CRP",
+    "companies": 54
+   },
+   {
+    "area": "NT-proBNP",
+    "companies": 28
+   },
+   {
+    "area": "cardiac troponin I",
+    "companies": 19
+   },
+   {
+    "area": "procalcitonin",
+    "companies": 17
+   },
+   {
+    "area": "D-dimer",
+    "companies": 13
+   },
+   {
+    "area": "TSH",
+    "companies": 11
+   },
+   {
+    "area": "neurofilament light",
+    "companies": 7
+   },
+   {
+    "area": "HIV",
+    "companies": 5
+   },
+   {
+    "area": "IL-6",
+    "companies": 5
+   },
+   {
+    "area": "HCV",
+    "companies": 4
+   },
+   {
+    "area": "influenza",
+    "companies": 3
+   },
+   {
+    "area": "GFAP",
+    "companies": 2
+   }
+  ]
+ },
+ "newsletter": {
+  "newsletters": 3,
+  "all_sends": {
+   "sends": 5,
+   "delivered": 11038,
+   "open": 32.3,
+   "click": 9.5
+  },
+  "initial_sends": {
+   "sends": 3,
+   "delivered": 7775,
+   "open": 36.7,
+   "click": 10.7
+  },
+  "resends": {
+   "sends": 2,
+   "delivered": 3263,
+   "open": 21.7,
+   "click": 6.6
+  },
+  "sends": [
+   {
+    "date": "2025-04-08",
+    "subject": "Our new application laboratory is open",
+    "type": "Initial",
+    "delivered": 2539,
+    "open": 32.2,
+    "click": 8.1,
+    "batches": 1,
+    "follows": null
+   },
+   {
+    "date": "2025-04-15",
+    "subject": "Our new application laboratory is open",
+    "type": "Resend",
+    "delivered": 1732,
+    "open": 22.0,
+    "click": 5.6,
+    "batches": 1,
+    "follows": "Our new application laboratory is open"
+   },
+   {
+    "date": "2025-05-13",
+    "subject": "Meet us at the European lab medicine congress",
+    "type": "Initial",
+    "delivered": 2591,
+    "open": 35.0,
+    "click": 9.6,
+    "batches": 1,
+    "follows": null
+   },
+   {
+    "date": "2025-06-08",
+    "subject": "Monthly round-up: NfL, team news and summer hours",
+    "type": "Initial",
+    "delivered": 2645,
+    "open": 42.7,
+    "click": 14.4,
+    "batches": 1,
+    "follows": null
+   },
+   {
+    "date": "2025-06-15",
+    "subject": "Monthly round-up: NfL, team news and summer hours",
+    "type": "Resend",
+    "delivered": 1531,
+    "open": 21.4,
+    "click": 7.8,
+    "batches": 1,
+    "follows": "Monthly round-up: NfL, team news and summer hours"
+   }
+  ]
+ },
+ "gaps": [],
+ "search": {
+  "source": "Google Search Console (domain property), synthetic",
+  "days_covered": 91,
+  "days_in_period": 91,
+  "clicks": 2798,
+  "impressions": 255562,
+  "ctr": 1.09,
+  "position": 15.1,
+  "product_pages": {
+   "clicks": 1060,
+   "impressions": 79894,
+   "ctr": 1.33,
+   "position": 21.6,
+   "pages_appearing": 137,
+   "pages_clicked": 68
+  },
+  "all_by_host": [
+   {
+    "host": "www.[domain]",
+    "clicks": 2183,
+    "impressions": 199339,
+    "pages": 465
+   },
+   {
+    "host": "[domain]",
+    "clicks": 615,
+    "impressions": 56223,
+    "pages": 162
+   }
+  ],
+  "by_group": [
+   {
+    "group": "CRP",
+    "ctr": 1.49,
+    "position": 17.3,
+    "pages": 2,
+    "clicks": 244,
+    "impressions": 16365
+   },
+   {
+    "group": "NT-proBNP",
+    "ctr": 1.45,
+    "position": 19.1,
+    "pages": 2,
+    "clicks": 165,
+    "impressions": 11380
+   },
+   {
+    "group": "procalcitonin",
+    "ctr": 1.38,
+    "position": 21.2,
+    "pages": 2,
+    "clicks": 94,
+    "impressions": 6812
+   },
+   {
+    "group": "cardiac troponin I",
+    "ctr": 1.08,
+    "position": 24.1,
+    "pages": 4,
+    "clicks": 94,
+    "impressions": 8719
+   },
+   {
+    "group": "neurofilament light",
+    "ctr": 1.7,
+    "position": 14.6,
+    "pages": 2,
+    "clicks": 65,
+    "impressions": 3815
+   },
+   {
+    "group": "D-dimer",
+    "ctr": 1.06,
+    "position": 25.7,
+    "pages": 2,
+    "clicks": 62,
+    "impressions": 5856
+   },
+   {
+    "group": "TSH",
+    "ctr": 1.05,
+    "position": 27.0,
+    "pages": 2,
+    "clicks": 51,
+    "impressions": 4863
+   },
+   {
+    "group": "HIV",
+    "ctr": 1.04,
+    "position": 26.8,
+    "pages": 2,
+    "clicks": 30,
+    "impressions": 2888
+   },
+   {
+    "group": "influenza",
+    "ctr": 1.16,
+    "position": 24.7,
+    "pages": 2,
+    "clicks": 29,
+    "impressions": 2500
+   },
+   {
+    "group": "IL-6",
+    "ctr": 1.09,
+    "position": 28.3,
+    "pages": 2,
+    "clicks": 26,
+    "impressions": 2383
+   },
+   {
+    "group": "GFAP",
+    "ctr": 1.33,
+    "position": 22.5,
+    "pages": 1,
+    "clicks": 19,
+    "impressions": 1432
+   },
+   {
+    "group": "HCV",
+    "ctr": 1.02,
+    "position": 30.8,
+    "pages": 2,
+    "clicks": 19,
+    "impressions": 1862
+   }
+  ],
+  "top_product_pages": [
+   {
+    "page": "/product/c-reactive-protein-monoclonal-antibody-cr2201",
+    "title": "C-reactive protein monoclonal antibody CR2201",
+    "host": "www.[domain]",
+    "position": 17.3,
+    "clicks": 155,
+    "impressions": 10414
+   },
+   {
+    "page": "/product/nt-probnp-monoclonal-antibody-nb2015",
+    "title": "NT-proBNP monoclonal antibody NB2015",
+    "host": "www.[domain]",
+    "position": 19.3,
+    "clicks": 90,
+    "impressions": 6207
+   },
+   {
+    "page": "/product/c-reactive-protein-native-antigen-ag2210",
+    "title": "C-reactive protein native antigen AG2210",
+    "host": "www.[domain]",
+    "position": 17.2,
+    "clicks": 89,
+    "impressions": 5951
+   },
+   {
+    "page": "/product/nt-probnp-recombinant-antigen-ag2040",
+    "title": "NT-proBNP recombinant antigen AG2040",
+    "host": "www.[domain]",
+    "position": 19.2,
+    "clicks": 67,
+    "impressions": 4655
+   },
+   {
+    "page": "/product/procalcitonin-monoclonal-antibody-pc2301",
+    "title": "Procalcitonin monoclonal antibody PC2301",
+    "host": "www.[domain]",
+    "position": 21.8,
+    "clicks": 63,
+    "impressions": 4644
+   },
+   {
+    "page": "/product/d-dimer-monoclonal-antibody-dd2401",
+    "title": "D-dimer monoclonal antibody DD2401",
+    "host": "www.[domain]",
+    "position": 24.0,
+    "clicks": 45,
+    "impressions": 4259
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1021",
+    "title": "Cardiac troponin I monoclonal antibody CT1021",
+    "host": "www.[domain]",
+    "position": 23.1,
+    "clicks": 45,
+    "impressions": 4122
+   },
+   {
+    "page": "/product/neurofilament-light-monoclonal-antibody-nf3101",
+    "title": "Neurofilament light monoclonal antibody NF3101",
+    "host": "www.[domain]",
+    "position": 14.0,
+    "clicks": 41,
+    "impressions": 2427
+   },
+   {
+    "page": "/product/cardiac-troponin-i-monoclonal-antibody-ct1034",
+    "title": "Cardiac troponin I monoclonal antibody CT1034",
+    "host": "www.[domain]",
+    "position": 23.8,
+    "clicks": 32,
+    "impressions": 3012
+   },
+   {
+    "page": "/product/tsh-monoclonal-antibody-th2501",
+    "title": "TSH monoclonal antibody TH2501",
+    "host": "www.[domain]",
+    "position": 26.0,
+    "clicks": 32,
+    "impressions": 3095
+   },
+   {
+    "page": "/product/procalcitonin-recombinant-antigen-ag2330",
+    "title": "Procalcitonin recombinant antigen AG2330",
+    "host": "www.[domain]",
+    "position": 21.9,
+    "clicks": 30,
+    "impressions": 2167
+   },
+   {
+    "page": "/product/neurofilament-light-recombinant-antigen-ag3120",
+    "title": "Neurofilament light recombinant antigen AG3120",
+    "host": "www.[domain]",
+    "position": 15.2,
+    "clicks": 27,
+    "impressions": 1560
+   },
+   {
+    "page": "/product/interleukin-6-monoclonal-antibody-il3401",
+    "title": "Interleukin-6 monoclonal antibody IL3401",
+    "host": "www.[domain]",
+    "position": 29.1,
+    "clicks": 20,
+    "impressions": 1842
+   },
+   {
+    "page": "/product/tsh-native-antigen-ag2510",
+    "title": "TSH native antigen AG2510",
+    "host": "www.[domain]",
+    "position": 27.1,
+    "clicks": 19,
+    "impressions": 1768
+   },
+   {
+    "page": "/product/troponin-i-recombinant-antigen-ag1102",
+    "title": "Troponin I recombinant antigen AG1102",
+    "host": "www.[domain]",
+    "position": 25.2,
+    "clicks": 18,
+    "impressions": 1665
+   },
+   {
+    "page": "/product/hiv-1-p24-monoclonal-antibody-hv3601",
+    "title": "HIV-1 p24 monoclonal antibody HV3601",
+    "host": "www.[domain]",
+    "position": 27.2,
+    "clicks": 18,
+    "impressions": 1839
+   },
+   {
+    "page": "/product/influenza-a-nucleoprotein-monoclonal-antibody-fl3701",
+    "title": "Influenza A nucleoprotein monoclonal antibody FL3701",
+    "host": "www.[domain]",
+    "position": 24.5,
+    "clicks": 18,
+    "impressions": 1591
+   },
+   {
+    "page": "/product/d-dimer-antigen-ag2420",
+    "title": "D-dimer antigen AG2420",
+    "host": "www.[domain]",
+    "position": 25.7,
+    "clicks": 17,
+    "impressions": 1597
+   },
+   {
+    "page": "/product/hcv-core-recombinant-antigen-ag3501",
+    "title": "HCV core recombinant antigen AG3501",
+    "host": "www.[domain]",
+    "position": 30.8,
+    "clicks": 13,
+    "impressions": 1355
+   },
+   {
+    "page": "/product/hiv-1-gp41-recombinant-antigen-ag3620",
+    "title": "HIV-1 gp41 recombinant antigen AG3620",
+    "host": "www.[domain]",
+    "position": 26.6,
+    "clicks": 12,
+    "impressions": 1182
+   },
+   {
+    "page": "/product/influenza-b-nucleoprotein-monoclonal-antibody-fl3720",
+    "title": "Influenza B nucleoprotein monoclonal antibody FL3720",
+    "host": "www.[domain]",
+    "position": 23.6,
+    "clicks": 12,
+    "impressions": 1023
+   },
+   {
+    "page": "/product/gfap-monoclonal-antibody-gf3201",
+    "title": "GFAP monoclonal antibody GF3201",
+    "host": "www.[domain]",
+    "position": 22.7,
+    "clicks": 10,
+    "impressions": 781
+   },
+   {
+    "page": "/product/troponin-i-native-antigen-ag1110",
+    "title": "Troponin I native antigen AG1110",
+    "host": "www.[domain]",
+    "position": 23.7,
+    "clicks": 10,
+    "impressions": 952
+   },
+   {
+    "page": "/product/interleukin-6-recombinant-antigen-ag3410",
+    "title": "Interleukin-6 recombinant antigen AG3410",
+    "host": "www.[domain]",
+    "position": 27.4,
+    "clicks": 7,
+    "impressions": 650
+   },
+   {
+    "page": "/product/hcv-ns3-recombinant-antigen-ag3510",
+    "title": "HCV NS3 recombinant antigen AG3510",
+    "host": "www.[domain]",
+    "position": 31.1,
+    "clicks": 6,
+    "impressions": 593
+   }
+  ],
+  "brand": {
+   "clicks": 731,
+   "impressions": 5410,
+   "query_clicks": 896,
+   "top_queries": [
+    {
+     "query": "[brand]",
+     "clicks": 336,
+     "impressions": 2489
+    },
+    {
+     "query": "[brand] antibodies",
+     "clicks": 103,
+     "impressions": 757
+    },
+    {
+     "query": "[brand] antigens",
+     "clicks": 73,
+     "impressions": 541
+    },
+    {
+     "query": "[brand] catalogue",
+     "clicks": 59,
+     "impressions": 433
+    },
+    {
+     "query": "[brand] datasheet",
+     "clicks": 51,
+     "impressions": 378
+    },
+    {
+     "query": "[brand] shop",
+     "clicks": 43,
+     "impressions": 325
+    }
+   ],
+   "share_of_query_clicks": 81.6
+  },
+  "partial": false
+ },
+ "awareness": {
+  "ai_sessions": 26,
+  "ai_engaged_sessions": 20,
+  "ai_by_source": [
+   {
+    "source": "chatgpt.com",
+    "sessions": 15,
+    "engaged": 11
+   },
+   {
+    "source": "perplexity.ai",
+    "sessions": 5,
+    "engaged": 3
+   },
+   {
+    "source": "gemini.google.com",
+    "sessions": 3,
+    "engaged": 3
+   },
+   {
+    "source": "copilot.microsoft.com",
+    "sessions": 3,
+    "engaged": 3
+   },
+   {
+    "source": "claude.ai",
+    "sessions": 2,
+    "engaged": 1
+   }
+  ],
+  "product_page_views": 4994,
+  "product_views_by_group": [
+   {
+    "group": "CRP",
+    "views": 1361
+   },
+   {
+    "group": "NT-proBNP",
+    "views": 652
+   },
+   {
+    "group": "cardiac troponin I",
+    "views": 431
+   },
+   {
+    "group": "procalcitonin",
+    "views": 388
+   },
+   {
+    "group": "D-dimer",
+    "views": 316
+   },
+   {
+    "group": "TSH",
+    "views": 258
+   },
+   {
+    "group": "neurofilament light",
+    "views": 170
+   },
+   {
+    "group": "HIV",
+    "views": 112
+   },
+   {
+    "group": "IL-6",
+    "views": 108
+   },
+   {
+    "group": "HCV",
+    "views": 98
+   },
+   {
+    "group": "influenza",
+    "views": 61
+   },
+   {
+    "group": "GFAP",
+    "views": 40
+   }
+  ]
+ },
+ "context": {
+  "notes": "New application laboratory opened (corporate news). European lab medicine congress.",
+  "source": "synthetic"
+ },
+ "start": "2025-04-01",
+ "end": "2025-06-30",
+ "captured_at": "2025-06-30T23:59:00+00:00",
+ "synthetic": true
+}

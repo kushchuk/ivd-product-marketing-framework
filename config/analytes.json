@@ -1,0 +1,20 @@
+{
+  "_about": "Analyte synonym table. Maps how an analyte is WRITTEN in a post or newsletter (left list) to how it APPEARS in a URL slug (right list). This is domain vocabulary, not monthly maintenance: extend it only when product matching reports something in `unmatched`. Mentions and slugs are matched case-insensitively as WHOLE TOKENS (not inside a longer word), because substring matching silently credits 'influenza' pages to NfL ('nfl') and 'igfbp' pages to FBP ('fbp').",
+  "catalogue_code_pattern": "\\b([A-Z]{2}\\d{4})\\b",
+  "product_post_types": ["Product launch", "Product / science education"],
+  "analytes": {
+    "cardiac troponin I":   {"mentions": ["ctni", "troponin i", "cardiac troponin"], "slugs": ["troponin-i", "ctni"]},
+    "NT-proBNP":            {"mentions": ["nt-probnp", "probnp", "bnp"],              "slugs": ["nt-probnp", "probnp"]},
+    "CRP":                  {"mentions": ["crp", "c-reactive protein"],               "slugs": ["c-reactive-protein", "crp"]},
+    "procalcitonin":        {"mentions": ["procalcitonin", "pct"],                    "slugs": ["procalcitonin"]},
+    "D-dimer":              {"mentions": ["d-dimer", "ddimer"],                       "slugs": ["d-dimer"]},
+    "TSH":                  {"mentions": ["tsh", "thyroid stimulating"],              "slugs": ["tsh"]},
+    "neurofilament light":  {"mentions": ["nfl", "neurofilament"],                    "slugs": ["neurofilament"]},
+    "GFAP":                 {"mentions": ["gfap", "glial fibrillary"],                "slugs": ["gfap", "glial-fibrillary"]},
+    "IL-6":                 {"mentions": ["il-6", "interleukin 6", "interleukin-6"],  "slugs": ["interleukin-6", "il-6"]},
+    "HBsAg":                {"mentions": ["hbsag", "hepatitis b"],                    "slugs": ["hbsag", "hepatitis-b"]},
+    "HCV":                  {"mentions": ["hcv", "hepatitis c"],                      "slugs": ["hcv", "hepatitis-c"]},
+    "HIV":                  {"mentions": ["hiv", "p24", "gp41"],                      "slugs": ["hiv", "p24", "gp41"]},
+    "influenza":            {"mentions": ["influenza", "flu"],                       "slugs": ["influenza"]}
+  }
+}
