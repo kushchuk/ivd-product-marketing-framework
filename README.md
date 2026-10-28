@@ -75,7 +75,6 @@ The promotion question draws on four measurement layers, each with its own dashb
 | [Product matching](docs/04-product-matching.md) | How content is linked to product pages automatically |
 | [Decision log](docs/05-decision-log.md) | What is deliberately *not* measured, and why |
 | [Data-quality pitfalls](docs/06-data-quality-pitfalls.md) | A checklist for any B2B setup |
-| [MQL method](docs/07-mql-method.md) | The demand layer (marketing-qualified leads): designed, data pending |
 | [AI workflow](docs/08-ai-workflow.md) | How the monthly run works with an AI agent, and where a human stays in the loop |
 | [Promotion impact](docs/09-promotion-impact.md) | The scorecard method: windows, the site-trend control, and its limits |
 | [Search data platform](docs/10-search-data-platform.md) | The daily-synced database behind the search and awareness layers |

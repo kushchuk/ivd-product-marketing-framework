@@ -63,4 +63,4 @@ The **Aggregate** column says how a metric combines across months into a quarter
 
 ## Layer 4: Demand
 
-See the [MQL method](07-mql-method.md). It is defined, but not yet populated with data.
+The method for this layer is still in progress and is not published here.

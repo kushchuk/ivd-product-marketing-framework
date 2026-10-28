@@ -6,7 +6,7 @@ Leaving a metric out is a decision. Each row below was a conscious choice, usual
 
 | Not reported | Why | Reported instead |
 |---|---|---|
-| **All form submissions as a lead KPI** | GA4's `form_submit` bundles newsletter sign-ups, site search, logins and registration with genuine inquiries. It is the biggest number available, which is exactly why it gets quoted, and it means nothing. | Document downloads (`file_download`) as the lead signal; real inquiries in the [MQL layer](07-mql-method.md) |
+| **All form submissions as a lead KPI** | GA4's `form_submit` bundles newsletter sign-ups, site search, logins and registration with genuine inquiries. It is the biggest number available, which is exactly why it gets quoted, and it means nothing. | Document downloads (`file_download`) as the lead signal; real inquiries in the MQL layer |
 | **Unaudited low-volume conversion events** | A conversion event nobody has audited can undercount badly and quietly. Audit it before it becomes a management number. | Downloads, and inquiries counted from the inboxes |
 | **Direct traffic as a brand metric** | Bots inflate it. In the sample, about 2,000 extra low-engagement sessions appear in Nov–Dec 2025. It cannot be read as people typing the address. | Branded search clicks, AI-assistant visits |
 | **Third-party authority or visibility scores** | No consistent monthly series, a single-country database, and they measure links, not awareness. | Branded search, identified companies |

@@ -41,7 +41,7 @@ The buyer journey is long and mostly silent. An assay developer may read a datas
 | **1. Product visibility** | Can buyers find our product pages in search? | Product-page search clicks per day, average position, clicks by product area | Google Search Console |
 | **2. Product awareness** | Are target companies studying our products? | Identified companies on product pages, companies downloading documents, interest per product area | Leadfeeder (reverse IP), GA4, Buffer |
 | **3. Brand awareness** | Do people know us and look for us by name? | Branded search clicks, visits from AI assistants, LinkedIn reach and followers | Search Console, GA4, Buffer, LinkedIn (manual) |
-| **4. Demand (MQL)** | Do they ask us about a specific product? | Product inquiries per company, one per product named | Form and inquiry inboxes (see [MQL method](07-mql-method.md)) |
+| **4. Demand (MQL)** | Do they ask us about a specific product? | Product inquiries per company, one per product named | Form and inquiry inboxes (method in progress, not published here) |
 
 An **Overall** tab sits on top for the monthly meeting. It covers LinkedIn, the website, the newsletter and identified companies, at the level a head of marketing presents.
 

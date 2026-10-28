@@ -27,7 +27,7 @@ promotion (product area, month)
 
 | Engaged companies | Of which existing customers | With an open opportunity | With a new product inquiry within 90 days | Not yet in CRM |
 |---|---|---|---|---|
-| a count | a count | a count | a count ([MQL method](07-mql-method.md)) | a count, a prospect list for sales |
+| a count | a count | a count | a count (MQL layer) | a count, a prospect list for sales |
 
 The "not yet in CRM" group is the most useful output for a small team. It is a short, evidence-based list of organisations studying a product, handed to sales with context: which product, which documents, when.
 
@@ -44,4 +44,4 @@ The "not yet in CRM" group is the most useful output for a small team. It is a s
 
 - [ ] Which CRM export, and which fields identify an account reliably (domain, VAT ID, name)?
 - [ ] Who owns the matched list on the commercial side, and how often do they want it?
-- [ ] Is "new product inquiry" counted from the MQL inboxes (see the [MQL method](07-mql-method.md)) once that layer has data?
+- [ ] Is "new product inquiry" counted from the MQL inboxes once that layer has data?
