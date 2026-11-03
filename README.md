@@ -57,7 +57,7 @@ This is evidence, not proof: correlation over a handful of months. The method an
 - **A monthly report that didn't exist before.** The company had no regular monthly marketing report. Now one is produced in under an hour a month, read by the head of marketing and shown in the monthly management meeting.
 - **One place to see what promotion produced.** Which product promotions moved interest, in which product areas, and by how much. Before, answering that meant combining exports from several tools by hand.
 - **Read next to the pipeline.** In the management meeting, promotion impact is discussed alongside the sales pipeline. A drafted next step matches the companies that engaged after a promotion to CRM accounts and open opportunities: [docs/11-pipeline-connection.md](docs/11-pipeline-connection.md).
-- **Built lean.** Free tools, existing subscriptions and AI assistance (Claude, plus Lovable's app builder) instead of a BI team or an agency. An estimated 220–420 hours of external developer and analyst work were done in-house this way. The stack and what each tool costs (by tier) are in [docs/08-ai-workflow.md](docs/08-ai-workflow.md#a-lean-stack).
+- **Built lean.** Free tools, existing subscriptions and AI assistance (Claude, plus Lovable's app builder) instead of a BI team or an agency. A few hundred hours of external developer and analyst work were done in-house this way (a rough estimate, broken down in the AI workflow doc). The stack and what each tool costs (by tier) are in [docs/08-ai-workflow.md](docs/08-ai-workflow.md#a-lean-stack).
 
 ## The framework underneath
 
