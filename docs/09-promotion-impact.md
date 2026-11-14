@@ -8,7 +8,7 @@ The head of marketing asks one thing of every launch, product post, application 
 
 | Output | Metric | What it tells you | Source |
 |---|---|---|---|
-| **Engagement** | Companies browsing the area's product pages | Target organisations started studying it | Leadfeeder |
+| **Engagement** | Companies browsing the area's product pages | Target organizations started studying it | Leadfeeder |
 | | Companies downloading the area's documents | They took documented action (datasheet, application note) | Leadfeeder |
 | **Product awareness** | Google impressions per day | The product is **seen**: awareness reach | Search Console |
 | | Google clicks per day | The product is **chosen**: seen and judged relevant | Search Console |
@@ -18,7 +18,7 @@ Impressions and clicks are kept apart on purpose. Impressions measure reach, but
 
 ## From promotion to product area
 
-A promotion is linked to a product area automatically, by the same [product matching](04-product-matching.md) that powers the Product awareness tab: catalogue codes, analyte names, and the slugs of the news items that announced it. A news item counts as a promotion only in the month it first appears, not in every month it is still being read.
+A promotion is linked to a product area automatically, by the same [product matching](04-product-matching.md) that powers the Product awareness tab: catalog codes, analyte names, and the slugs of the news items that announced it. A news item counts as a promotion only in the month it first appears, not in every month it is still being read.
 
 ## The scorecard
 

@@ -6,7 +6,7 @@ If IT has to approve any of these, see [the IT request template](#template-reque
 
 ## Step 1. Find your GA4 property ID
 
-In GA4: **Admin → Property → Property details.** Copy the number labelled **Property ID** (digits only, for example `123456789`).
+In GA4: **Admin → Property → Property details.** Copy the number labeled **Property ID** (digits only, for example `123456789`).
 
 ## Step 2. Create a Google Cloud project and switch on the API
 

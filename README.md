@@ -2,9 +2,9 @@
 
 **When we promote a product, what do we get back?**
 
-This repository is a framework and a live dashboard that answer that question for a company whose marketing is about its product catalogue, not about campaigns.
+This repository is a framework and a live dashboard that answer that question for a company whose marketing is about its product catalog, not about campaigns.
 
-> **All data in this repository is synthetic or anonymised.** Company names, domains, catalogue numbers and figures are fictional. The method reflects real in-house work at an in-vitro diagnostics (IVD) company; the numbers do not.
+> **All data in this repository is synthetic or anonymized.** Company names, domains, catalog numbers and figures are fictional. The method reflects real in-house work at an in-vitro diagnostics (IVD) company; the numbers do not.
 
 **[Open the live demo dashboard →](https://kushchuk.github.io/ivd-product-marketing-framework/dashboard/)**
 
@@ -29,7 +29,7 @@ A head of marketing at an IVD raw-materials supplier asks one thing of every lau
 Answering that is harder than it sounds:
 
 - **Buyers rarely fill in forms.** They read datasheets, download application notes and compare products for months before anyone asks for a quote, so "leads" don't show the effect.
-- **The catalogue is the content.** Hundreds of antibodies and antigens, grouped by analyte (the biomarker an assay measures). The effect has to be measured per product area, not for the site as a whole.
+- **The catalog is the content.** Hundreds of antibodies and antigens, grouped by analyte (the biomarker an assay measures). The effect has to be measured per product area, not for the site as a whole.
 - **The data sits in five tools with different scopes:**
   - web analytics (GA4);
   - Google Search Console, which shows how pages perform in Google search;
@@ -70,7 +70,7 @@ The promotion question draws on four measurement layers, each with its own dashb
 | | |
 |---|---|
 | [Framework](docs/01-framework.md) | The question, the two outputs and the four layers |
-| [Metric catalogue](docs/02-metric-catalogue.md) | Every metric: definition, source and how it may be aggregated |
+| [Metric catalog](docs/02-metric-catalogue.md) | Every metric: definition, source and how it may be aggregated |
 | [Counting rules](docs/03-counting-rules.md) | Sum vs re-derive vs never-sum, email resends, partial periods |
 | [Product matching](docs/04-product-matching.md) | How content is linked to product pages automatically |
 | [Decision log](docs/05-decision-log.md) | What is deliberately *not* measured, and why |
@@ -81,7 +81,7 @@ The promotion question draws on four measurement layers, each with its own dashb
 | [Pipeline connection](docs/11-pipeline-connection.md) | Draft: how promotion impact is read against the sales pipeline today, and the planned CRM match |
 | [`dashboard/`](dashboard/) | Source of the demo dashboard: one self-contained HTML file, no dependencies (view it via the live demo link above) |
 | [`scripts/`](scripts/) | Sample-data generator, aggregation, product matching, resend detection, dashboard builder |
-| [`ai-workflow/`](ai-workflow/) | The agent skill and the monthly runbook, generalised |
+| [`ai-workflow/`](ai-workflow/) | The agent skill and the monthly runbook, generalized |
 | [`ga4-export/`](ga4-export/) | A scheduled monthly GA4 export for non-developers: one Python script, setup guides for someone who has never used the command line, and an IT-request template. It was the first data route and is now the backup to the daily sync |
 
 ## How it was built

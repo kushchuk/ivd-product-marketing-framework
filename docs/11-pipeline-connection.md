@@ -29,11 +29,11 @@ promotion (product area, month)
 |---|---|---|---|---|
 | a count | a count | a count | a count (MQL layer) | a count, a prospect list for sales |
 
-The "not yet in CRM" group is the most useful output for a small team. It is a short, evidence-based list of organisations studying a product, handed to sales with context: which product, which documents, when.
+The "not yet in CRM" group is the most useful output for a small team. It is a short, evidence-based list of organizations studying a product, handed to sales with context: which product, which documents, when.
 
 ### Design rules, decided in advance
 
-- **Company level only.** Reverse-IP data identifies organisations, not people, and the match stays at that level.
+- **Company level only.** Reverse-IP data identifies organizations, not people, and the match stays at that level.
 - **Internal only.** The matched view lives with the commercial team and is never published.
 - **The CRM is not complete.** If sales logs mainly the deals it pursues, the CRM undercounts early conversations. "Not in CRM" means "not logged", not "no contact".
 - **Reverse-IP coverage is partial.** Many visits stay unidentified, so counts are a floor, not a total.

@@ -7,7 +7,7 @@ Python 3.9+, standard library only (`python3` on Mac/Linux, `python` on Windows)
 | Script | What it does |
 |---|---|
 | `generate_sample_data.py` | Writes the synthetic sample store in `data/sample/` (deterministic) |
-| `snapshot.py` | Period maths, store read and write, aggregation (sum, re-derive, refuse distinct) |
+| `snapshot.py` | Period math, store read and write, aggregation (sum, re-derive, refuse distinct) |
 | `detect_resends.py` | Email export → newsletter block, with resend and batch-split detection |
 | `product_match.py` | Links published content to product pages; interest per product area per period |
 | `build_dashboard.py` | Snapshot store → one self-contained HTML dashboard, including the promotion-impact scorecard (`impact()`) |

@@ -26,7 +26,7 @@ Each item is something that produced, or nearly produced, a wrong number in real
 ## Reverse-IP company identification (Leadfeeder)
 
 - [ ] **UTC timestamps.** Bucket by the account's local time zone, or the months won't sum to the quarter.
-- [ ] **URL parameters split pages.** Normalise paths before grouping, and union company sets when merging.
+- [ ] **URL parameters split pages.** Normalize paths before grouping, and union company sets when merging.
 - [ ] **Page-depth mismatch between periods.** Same depth every month, or re-pull.
 - [ ] **Scope.** It usually covers every company domain, so it never reconciles with a single-site GA4 property.
 - [ ] **Generic page titles.** Some pages come back titled only with the site name. Fall back to the URL slug so the row is identifiable.
@@ -34,7 +34,7 @@ Each item is something that produced, or nearly produced, a wrong number in real
 ## Email platform
 
 - [ ] **Resends and batch splits** inflate the send count. See [counting rules](03-counting-rules.md#2-newsletters-count-newsletters-not-sends).
-- [ ] **A column labelled "clicks" may hold a percentage.** Check before summing it.
+- [ ] **A column labeled "clicks" may hold a percentage.** Check before summing it.
 - [ ] **A bounce rate of 0.00% on every send** means bounces aren't tracked, not that none happened.
 - [ ] **Column order changes between exports.** Map columns by header name.
 - [ ] **Test sends:** exclude them by specific phrases, never by a bare word.

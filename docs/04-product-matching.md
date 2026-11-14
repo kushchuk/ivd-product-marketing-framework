@@ -10,7 +10,7 @@ The difficulty is that a post says *"Introducing AG3307, a recombinant HBsAg ant
 
 ## Three signals, strongest first
 
-1. **Catalogue code.** An exact code hit is unambiguous. Page URLs and titles often carry the code. The code pattern is set in [`config/analytes.json`](../config/analytes.json).
+1. **Catalog code.** An exact code hit is unambiguous. Page URLs and titles often carry the code. The code pattern is set in [`config/analytes.json`](../config/analytes.json).
 2. **Analyte synonyms.** A small table maps how an analyte is *written* (HBsAg, NfL, cTnI) to how it *appears in URLs* (`hbsag`, `neurofilament`, `troponin-i`). This is domain vocabulary, not monthly maintenance: it changes only when the company enters a new analyte area.
 3. **The news-slug bridge.** News slugs are descriptive and usually carry both the code and the analyte. So a post naming only a code still reaches the product pages through the news item that announced it.
 

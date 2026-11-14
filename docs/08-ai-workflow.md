@@ -71,7 +71,7 @@ A rough estimate of what a freelance developer or analyst would need for the sam
 | Search data platform: 5 API integrations, database with row-level security, daily sync and backfill, drill-down app | 110–210 |
 | Reporting pipeline and dashboard: scripts, snapshot store, product matching, templates, two audits | 80–160 |
 | GA4 export script with scheduling and guides | 12–24 |
-| Reverse-IP tool audit and utilisation plan | 16–32 |
+| Reverse-IP tool audit and utilization plan | 16–32 |
 | **Total** | **≈220–420** (≈6–11 work-weeks) |
 
 The monthly run itself now takes the marketer under an hour.
@@ -90,5 +90,5 @@ These are the rules that turned "the AI made a dashboard" into "the numbers can 
 
 ## Files
 
-- [`ai-workflow/SKILL.md`](../ai-workflow/SKILL.md): the agent skill, generalised (company-specific paths and IDs removed)
+- [`ai-workflow/SKILL.md`](../ai-workflow/SKILL.md): the agent skill, generalized (company-specific paths and IDs removed)
 - [`ai-workflow/monthly-runbook.md`](../ai-workflow/monthly-runbook.md): the human checklist for the monthly run

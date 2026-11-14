@@ -25,7 +25,7 @@ The [Promotion impact](09-promotion-impact.md) view answers it directly, as a sc
 
 ## Why a product-heavy company needs a different model
 
-Campaign dashboards answer "how did this campaign perform?". For a company selling a catalogue of hundreds of reagents to R&D teams, that is rarely the question management asks. The questions they do ask are:
+Campaign dashboards answer "how did this campaign perform?". For a company selling a catalog of hundreds of reagents to R&D teams, that is rarely the question management asks. The questions they do ask are:
 
 - Which product lines are buyers looking at, and is that changing?
 - Did announcing a product make any difference to interest in it?
@@ -47,13 +47,13 @@ An **Overall** tab sits on top for the monthly meeting. It covers LinkedIn, the 
 
 ### Why this order
 
-The layers run from **least to most intent**. Visibility is the precondition: a page nobody can find cannot build interest. Product awareness is the most valuable signal this market gives off before a conversation starts. A company that downloads an application note is doing assay-development homework. Brand awareness comes after it, because in a catalogue business people often meet a product before they meet the company. Demand is the layer where marketing hands over to sales.
+The layers run from **least to most intent**. Visibility is the precondition: a page nobody can find cannot build interest. Product awareness is the most valuable signal this market gives off before a conversation starts. A company that downloads an application note is doing assay-development homework. Brand awareness comes after it, because in a catalog business people often meet a product before they meet the company. Demand is the layer where marketing hands over to sales.
 
 These layers are not a strict funnel. A company can appear in layer 4 without ever showing up in layers 1 to 3, for example a long-standing customer emailing directly. So the layers are never multiplied into conversion rates.
 
 ## Design principles
 
-1. **Ask the catalogue, not the campaign.** Product areas (grouped by analyte, the biomarker an assay measures) are the main unit, and campaigns are context.
+1. **Ask the catalog, not the campaign.** Product areas (grouped by analyte, the biomarker an assay measures) are the main unit, and campaigns are context.
 2. **Seen is not chosen.** Search impressions measure awareness reach; clicks measure that the right people chose the result. The two are always shown side by side, never one alone.
 3. **Every metric declares how it aggregates:** sum, re-derive or never sum. See [counting rules](03-counting-rules.md). This one rule prevents most wrong numbers.
 4. **Gaps are shown, never zero-filled.** "Not captured" and "none sent" are different results and look different.

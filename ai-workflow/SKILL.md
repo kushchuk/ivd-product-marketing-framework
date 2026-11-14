@@ -44,7 +44,7 @@ This is the only metric that can't be recovered later. If it's missing, say so p
 
 ### 4. Identified companies: Leadfeeder
 
-Page through the web visits for the period and save each page's JSON, then aggregate. Bucket by the account's **local time zone**, normalise URL parameters and keep the **top 150** product pages. Leadfeeder covers every company domain, so it never reconciles with GA4.
+Page through the web visits for the period and save each page's JSON, then aggregate. Bucket by the account's **local time zone**, normalize URL parameters and keep the **top 150** product pages. Leadfeeder covers every company domain, so it never reconciles with GA4.
 
 ### 5. Newsletter: email-platform export
 

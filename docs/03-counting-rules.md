@@ -40,7 +40,7 @@ Search Console occasionally has days missing on the provider's side. A month wit
 ## 4. LinkedIn
 
 - **Engagement rate = (reactions + comments + shares) ÷ impressions,** computed yourself, everywhere: per post, per post type and per period. Platform-supplied rate fields can return implausible values.
-- **Lead with impressions and engagement rate, not reactions.** Reactions favour posts that are easy to like. Show impressions and engagement rate per post type as **two separate charts**, because they cannot share an axis.
+- **Lead with impressions and engagement rate, not reactions.** Reactions favor posts that are easy to like. Show impressions and engagement rate per post type as **two separate charts**, because they cannot share an axis.
 - **Followers must be captured every month or they are lost.** LinkedIn shows a rolling window, not calendar periods. Always set a custom date range that matches the period exactly. August 2025 in the sample was never captured, and the dashboard shows the gap instead of a zero.
 - **Impressions keep accruing for weeks after capture.** Figures are frozen at capture time; don't refresh old months piecemeal.
 

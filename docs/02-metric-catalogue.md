@@ -1,4 +1,4 @@
-# 2. Metric catalogue
+# 2. Metric catalog
 
 > Sample data only: every number in this repository is synthetic.
 
