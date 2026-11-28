@@ -2,7 +2,7 @@
 
 **When we promote a product, what do we get back?**
 
-This repository is a framework and a live dashboard that answer that question for a company whose marketing is about its product catalog, not about campaigns.
+This repository is a framework and a live dashboard that answer that question for a company whose marketing is about its product catalog and portfolio, not about campaigns.
 
 > **All data in this repository is synthetic or anonymized.** Company names, domains, catalog numbers and figures are fictional. The method reflects real in-house work at an in-vitro diagnostics (IVD) company; the numbers do not.
 
