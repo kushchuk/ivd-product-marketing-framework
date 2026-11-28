@@ -2,6 +2,8 @@
 
 > Sample data only: products, codes and numbers are fictional; analyte names are generic biomarker names.
 
+> **Sample version and real version.** This page describes the rule-based matching used for the sample data (catalog codes, synonyms, news slugs). In the real dashboard, the product area is found by a semantic reading of the page URLs and the content of the LinkedIn posts. It stops at the product name (for example influenza, troponin, a type of antigen): no sub-products, and no roll-up into disease groups.
+
 ## The question
 
 "Did talking about a product make any difference to interest in it?" A team should be able to answer that every month without maintaining a spreadsheet that maps posts to pages.
