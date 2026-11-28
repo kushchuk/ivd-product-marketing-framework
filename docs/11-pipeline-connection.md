@@ -9,8 +9,8 @@ In this market a customer, once won, typically stays for years and orders many t
 ## Today: read side by side
 
 - The **head of marketing** uses the [Promotion impact](09-promotion-impact.md) view to see which product promotions moved engagement and awareness, and in which product areas.
-- The dashboard is shown in the **monthly management meeting**, where commercial leaders see it next to their own view of the pipeline. For example: interest in a newly launched antigen rose sharply, so are there conversations about it?
-- The link between the two is made by people, in the meeting. It is quick and needs no data integration, but it depends on someone noticing the connection.
+- The dashboard feeds the quarterly marketing performance report, which is shown at the company's all-hands meeting.
+- Reading marketing interest next to the pipeline is not a routine yet. When it happens, people make the link themselves: interest in a newly launched antigen rose sharply, so are there conversations about it? That is quick and needs no data integration, but it depends on someone noticing the connection.
 
 ## Planned: match engaged companies to the CRM
 

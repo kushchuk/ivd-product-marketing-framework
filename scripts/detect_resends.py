@@ -15,7 +15,7 @@ This module:
 Rates are always volume-weighted from delivered counts, never averaged.
 
 Input CSV columns (header names, any order): date (YYYY-MM-DD), subject, delivered,
-open_pct, click_pct, status. Odoo, Mailchimp, HubSpot etc. exports map onto these.
+open_pct, click_pct, status. CRM, Mailchimp, HubSpot etc. exports map onto these.
 
 Usage:
     python detect_resends.py <export.csv> <start YYYY-MM-DD> <end YYYY-MM-DD>

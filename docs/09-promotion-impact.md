@@ -1,6 +1,6 @@
 # 9. Promotion impact: the scorecard method
 
-> Sample data only: every number below comes from the synthetic sample store.
+> Sample data only: every number below comes from the synthetic sample store. The scorecard is a designed method, demonstrated here on sample data; it has not been run on the real data yet.
 
 ## The question
 
@@ -64,4 +64,4 @@ What it says:
 
 ## In the dashboard
 
-The **Promotion impact** tab shows the scorecard (sortable by any output), then a product-area picker with the five outputs as monthly charts, promotion months marked in orange. It is computed by `impact()` in [`scripts/build_dashboard.py`](../scripts/build_dashboard.py).
+The **Promotion impact** tab of the demo dashboard shows the scorecard (sortable by any output), then a product-area picker with the five outputs as monthly charts, promotion months marked in orange. It is computed by `impact()` in [`scripts/build_dashboard.py`](../scripts/build_dashboard.py).

@@ -2,7 +2,7 @@
 
 > Sample data only.
 
-The monthly report runs as a collaboration between a marketer and an AI agent: Claude (Anthropic), working in Cowork with connectors to the marketing tools. This page describes who does what, and the guardrails that make the output trustworthy.
+The monthly report runs as a collaboration between a marketer and an AI agent: Claude (Anthropic), with connectors to the marketing tools. This page describes who does what, and the guardrails that make the output trustworthy.
 
 ## Division of roles
 
@@ -49,14 +49,14 @@ The headquarters marketing team is small and its tool budget is limited, so the 
 | Buffer | LinkedIn post metrics | Free plan (aggregate reports capped at 31 days; per-post data works for any range) |
 | Semrush | One-off SEO snapshot for context | Free account (API quota runs out; not used for reporting) |
 | Leadfeeder | Identifying the companies behind visits | Already in place |
-| Odoo | Newsletter sends and exports | Already in place |
-| Claude (Cowork) | Analysis, scripts, dashboard, monthly runs, audits | Already in place |
+| CRM | Newsletter sends and exports | Already in place |
+| Claude | Analysis, scripts, dashboard, monthly runs, audits | Already in place |
 | Lovable (with its managed Postgres) | The daily-synced search database and app | Already in place; history fitted within the included storage |
 | Python, HTML | Scripts and the dashboard | Free, no packages needed |
 
 ### How the AI tools were used
 
-- **Claude as analyst and builder.** Claude works in Cowork with **connectors** (MCP) to Buffer, Leadfeeder and Lovable, and with read and write access to the marketing folder on my computer. It pulls data, writes and runs the scripts, builds the dashboard and audits the numbers. The agreed counting rules live in a **skill**, so every monthly run starts from the same rules.
+- **Claude as analyst and builder.** Claude works with **connectors** (MCP) to Buffer, Leadfeeder and Lovable, and with read and write access to the marketing folder on my computer. It pulls data, writes and runs the scripts, builds the dashboard and audits the numbers. The agreed counting rules live in a **skill**, so every monthly run starts from the same rules.
 - **Lovable as the app builder.** The search database and its app were built by Lovable's AI builder. Each change started as a written plan I reviewed and approved; some of those plans were drafted and checked with Claude through the Lovable connector. Claude reads the database with SELECT queries only.
 - **The human part is deliberate.** Follower counts, the newsletter export, the month's context and the final sign-off stay with me (see [guardrails](#guardrails)).
 

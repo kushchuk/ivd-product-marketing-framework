@@ -28,36 +28,38 @@ A head of marketing at an IVD raw-materials supplier asks one thing of every lau
 
 Answering that is harder than it sounds:
 
-- **Buyers rarely fill in forms.** They read datasheets, download application notes and compare products for months before anyone asks for a quote, so "leads" don't show the effect.
+- **Buyers rarely fill in forms.** They read datasheets, download application notes and compare products for months before anyone asks for a quote, so "leads" don't show the effect. Some do fill in a form when they are ready, but many prefer to email sales directly, and those emails are not tracked in the CRM yet.
 - **The catalog is the content.** Hundreds of antibodies and antigens, grouped by analyte (the biomarker an assay measures). The effect has to be measured per product area, not for the site as a whole.
 - **The data sits in five tools with different scopes:**
   - web analytics (GA4);
   - Google Search Console, which shows how pages perform in Google search;
-  - reverse-IP company identification, a tool that names the companies behind website visits;
+  - Leadfeeder, which names the companies behind website visits;
   - LinkedIn;
-  - the email platform.
+  - the CRM, which sends the newsletter.
 
   Added together naively, they produce plausible numbers that are wrong.
 - **Seasonality fakes impact.** A post published before a busy month always looks like it worked. Every output is therefore compared with the **site-wide trend** over the same months.
 
-## The answer: the Promotion impact view
+## Reading a promotion: the Promotion impact scorecard
+
+The real dashboard is an evergreen set of views: an Overall tab and one tab per measurement layer (see [the framework underneath](#the-framework-underneath)). A launch or a product post is one of the things you can read from it, not its only subject. The scorecard below is the method I designed for reading promotions against those numbers. Here it is built and demonstrated on sample data, as a **Promotion impact** tab of the demo dashboard. It has not been run on the real data yet.
 
 ![Promotion scorecard, sample data](assets/promotion-impact.png)
 
-Each row is one promotion. Each column is one output for that product area, shown as its change **above the site trend**. In the sample data, the shape the real work showed comes through clearly:
+Each row is one promotion: a product launch, a brochure, an application note (a how-to document for using a product). Each column is one thing it could change for that product's group of related products, shown as its change **above the trend of the whole site**, so a busy season doesn't pass as impact. In the sample data, three patterns show:
 
-- **New or small lines respond strongly.** The GFAP and HBsAg launches and the influenza brochure each move browsing, downloads, Google visibility and page views together.
-- **Established lines barely move.** A product line buyers already find (CRP here) stays within about 20 points of the site trend, whatever is published about it. The launches move by hundreds of points. One exception: April 2026 impressions, which are distorted by patient searches.
-- **Timing is loose.** The HIV application note's interest peaked a month after publication.
+- **A new or small product line responds strongly.** After a launch, browsing, downloads, Google visibility and page views rise together, by hundreds of percentage points.
+- **An established product line barely moves.** Buyers already find it, so publishing about it stays within about 20 points of the site trend.
+- **Timing is loose.** Interest in one application note peaked a month after it was published, so the method looks at the month of publication and the month after.
 
 This is evidence, not proof: correlation over a handful of months. The method and its limits are in [docs/09-promotion-impact.md](docs/09-promotion-impact.md).
 
 ## Impact
 
-- **A monthly report that didn't exist before.** The company had no regular monthly marketing report. Now one is produced in under an hour a month, read by the head of marketing and shown in the monthly management meeting.
-- **One place to see what promotion produced.** Which product promotions moved interest, in which product areas, and by how much. Before, answering that meant combining exports from several tools by hand.
-- **Read next to the pipeline.** In the management meeting, promotion impact is discussed alongside the sales pipeline. A drafted next step matches the companies that engaged after a promotion to CRM accounts and open opportunities: [docs/11-pipeline-connection.md](docs/11-pipeline-connection.md).
-- **Built lean.** Free tools, existing subscriptions and AI assistance (Claude, plus Lovable's app builder) instead of a BI team or an agency. A few hundred hours of external developer and analyst work were done in-house this way (a rough estimate, broken down in the AI workflow doc). The stack and what each tool costs (by tier) are in [docs/08-ai-workflow.md](docs/08-ai-workflow.md#a-lean-stack).
+- **A monthly report with a story.** The company already had a monthly report, but it was compiled by hand the same way every month and showed plain counts, such as LinkedIn impressions and website visitors, with little on how a launch or promotion had gone. There were no dashboards and no AI in it. Now the data is fetched automatically, the report takes under an hour a month, and it is read by the head of marketing and shown at the quarterly all-hands meeting.
+- **One place to see how products are doing.** Which product areas companies browse and download from, and how those areas are found in Google, month by month. Before, answering that meant combining exports from several tools by hand.
+- **Next step, drafted and not built: read next to the pipeline.** Matching the companies that engaged after a promotion to CRM accounts and open opportunities: [docs/11-pipeline-connection.md](docs/11-pipeline-connection.md).
+- **Built lean.** Free tools, existing subscriptions and AI instead of a BI team or an agency. Claude, with MCP connectors to the data sources, does the data work, and Lovable's app builder makes the dashboards behind the quarterly marketing performance reports. A few hundred hours of external developer and analyst work were done in-house this way (a rough estimate, broken down in the AI workflow doc). The stack and what each tool costs (by tier) are in [docs/08-ai-workflow.md](docs/08-ai-workflow.md#a-lean-stack).
 
 ## The framework underneath
 
@@ -90,7 +92,7 @@ The promotion question draws on four measurement layers, each with its own dashb
 
 **Architecture.** A database (built with Lovable on Supabase) syncs Search Console, GA4, LinkedIn posts and identified visits every day. Each month is captured once into a snapshot file. The dashboard, quarterly views and year-on-year comparisons are all rebuilt from those files, so nothing has to be fetched again to add a chart or compare periods.
 
-**In use.** The real version produces the monthly marketing update and the quarterly metrics report for the head of marketing, and is shown in the monthly management meeting.
+**In use.** The real version produces the monthly marketing update and the quarterly marketing performance report for the head of marketing, and is shown at the quarterly all-hands meeting.
 
 ## Run it yourself
 
@@ -107,7 +109,7 @@ The GA4 export in [`ga4-export/`](ga4-export/) needs your own GA4 property and a
 
 ## Tools modelled
 
-`Google Analytics 4` · `Google Search Console` · `Leadfeeder` · `Buffer` · `LinkedIn` · `Odoo email marketing` · `Lovable + Supabase` (daily search and analytics sync) · `Claude` (Cowork, skills, MCP connectors)
+`Google Analytics 4` · `Google Search Console` · `Leadfeeder` · `Buffer` · `LinkedIn` · `CRM email marketing` · `Lovable + Supabase` (daily search and analytics sync) · `Claude` (skills, MCP connectors)
 
 ---
 

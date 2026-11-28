@@ -43,7 +43,7 @@ The buyer journey is long and mostly silent. An assay developer may read a datas
 | **3. Brand awareness** | Do people know us and look for us by name? | Branded search clicks, visits from AI assistants, LinkedIn reach and followers | Search Console, GA4, Buffer, LinkedIn (manual) |
 | **4. Demand (MQL)** | Do they ask us about a specific product? | Product inquiries per company, one per product named | Form and inquiry inboxes (method in progress, not published here) |
 
-An **Overall** tab sits on top for the monthly meeting. It covers LinkedIn, the website, the newsletter and identified companies, at the level a head of marketing presents.
+An **Overall** tab sits on top for the monthly report. It covers LinkedIn, the website, the newsletter and identified companies, at the level a head of marketing presents.
 
 ### Why this order
 
