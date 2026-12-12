@@ -107,7 +107,7 @@ Then open `dashboard/index.html` in a browser.
 
 The GA4 export in [`ga4-export/`](ga4-export/) needs your own GA4 property and a read-only service-account key; its guides walk through the setup.
 
-## Tools modelled
+## Tools modeled
 
 `Google Analytics 4` · `Google Search Console` · `Leadfeeder` · `Buffer` · `LinkedIn` · `CRM email marketing` · `Lovable + Supabase` (daily search and analytics sync) · `Claude` (skills, MCP connectors)
 

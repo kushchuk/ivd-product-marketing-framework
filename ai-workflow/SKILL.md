@@ -3,7 +3,7 @@ name: product-marketing-report
 description: Build the monthly or quarterly product-marketing report (LinkedIn, website, search visibility, identified companies, newsletter) and refresh the trends dashboard. Use when asked for the monthly or quarterly marketing report, marketing metrics for the quarterly all-hands meeting, or to refresh the dashboard. Also use to capture a period's data without building a report ("snapshot last month").
 ---
 
-<!-- Generalised version of a real working skill. Company names, paths, account and
+<!-- Generalized version of a real working skill. Company names, paths, account and
      property IDs have been removed. All data in this repository is synthetic. -->
 
 # Product-marketing report
